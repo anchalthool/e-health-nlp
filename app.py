@@ -1,7 +1,7 @@
 from flask import Flask, render_template, session, redirect,request
 from functools import wraps
 import pymongo,os
-from VoicePrescrip.VoicePrescription import listen
+from VoicePrescription.VoicePrescription import listen
 import speech_recognition as sr
 
 app = Flask(__name__)

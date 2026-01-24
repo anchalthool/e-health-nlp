@@ -1,8 +1,8 @@
 import speech_recognition as sr
 import os
-from VoicePrescrip.extract_text import extract
-from VoicePrescrip.create_document import create
-from VoicePrescrip.send_mail import upload
+from VoicePrescription.extract_text import extract
+from VoicePrescription.create_document import create
+from VoicePrescription.send_mail import upload
 
 
 #send mail
